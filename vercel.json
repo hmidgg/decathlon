@@ -2,5 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "yarn build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/api/products", "destination": "/api/products/index.json" },
+    { "source": "/api/products/:id", "destination": "/api/products/:id.json" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
 }

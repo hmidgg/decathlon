@@ -8,10 +8,14 @@ import { enableMocking } from './testing/mocks';
 const root = document.getElementById('root');
 if (!root) throw new Error('No root element found');
 
-enableMocking().then(() => {
-  createRoot(root).render(
-    <React.StrictMode>
-      <App />
-    </React.StrictMode>,
-  );
-});
+// Render even when the mock worker cannot start (private browsing, no
+// service workers): the build also ships the product data as static JSON.
+enableMocking()
+  .catch(() => undefined)
+  .finally(() => {
+    createRoot(root).render(
+      <React.StrictMode>
+        <App />
+      </React.StrictMode>,
+    );
+  });
