@@ -3,8 +3,8 @@ import * as z from 'zod';
 import type { Product } from '../../../types/api';
 import type { ProductProfile } from '../lib/personality';
 
-import { sortBlocks } from './page-schema';
 import type { Block, PageSchema } from './page-schema';
+import { sortBlocks } from './page-schema.js';
 import type { RuleInput, VisitorLevel } from './rules';
 
 // The AI never writes the page directly. It returns a small, flat "plan"

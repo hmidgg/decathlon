@@ -6,7 +6,7 @@ import {
   aiPlanSchema,
   buildUserPrompt,
   personalizeRequestSchema,
-} from '../src/features/products/engine/ai-plan';
+} from '../src/features/products/engine/ai-plan.js';
 
 // Server side of "Adapter pour moi". The Gemini key stays here (env var),
 // never in the browser bundle. Used by the Vercel function and the Vite dev
