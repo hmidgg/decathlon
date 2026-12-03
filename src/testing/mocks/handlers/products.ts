@@ -30,7 +30,7 @@ export const productsHandlers = [
     const product = products.find((p) => p.supermodelId === params.productId);
     if (!product) {
       return HttpResponse.json(
-        { message: 'Product not found' },
+        { message: 'Produit introuvable' },
         { status: 404 },
       );
     }

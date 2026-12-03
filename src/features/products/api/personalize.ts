@@ -65,4 +65,7 @@ export const personalize = async (
   }
 };
 
-export const usePersonalize = () => useMutation({ mutationFn: personalize });
+// 'always': we handle offline ourselves (local plan); the default would pause
+// the mutation while offline and leave the button spinning.
+export const usePersonalize = () =>
+  useMutation({ mutationFn: personalize, networkMode: 'always' });
