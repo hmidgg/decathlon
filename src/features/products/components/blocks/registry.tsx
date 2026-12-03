@@ -228,7 +228,7 @@ const Benefits = ({ block }: BlockProps) => {
     );
   }
   return (
-    <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+    <ul className="grid grid-cols-[repeat(auto-fill,minmax(13rem,1fr))] gap-2">
       {product.productBenefits.map((b) => {
         const Icon = benefitIcon(b.productBenefitLabel);
         return (
